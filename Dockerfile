@@ -1,3 +1,1 @@
-FROM scratch
-COPY ./bin/nfs-subdir-external-provisioner /nfs-subdir-external-provisioner
-ENTRYPOINT ["/nfs-subdir-external-provisioner"]
+FROM eipwork/nfs-subdir-external-provisioner:v4.0.2
